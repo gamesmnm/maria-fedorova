@@ -7,7 +7,7 @@
 <meta name="description" content="Мария Фёдорова — создатель и генеральный директор студии «Мультограм», руководитель и продюсер проектов «ИИстории о важном», «МультиЗнания» и «Изобретариум».">
 <meta name="theme-color" content="#0d1013">
 <meta property="og:title" content="Мария Фёдорова — медиаменеджер и медиатехнолог">
-<meta property="og:description" content="Создатель и генеральный директор студии «Мультограм». Создаю мультфильмы, которые пробуждают у детей интерес к книгам, истории и науке.">
+<meta property="og:description" content="Создатель и генеральный директор студии «Мультограм». Вместе с командой создаю проекты, которые пробуждают у детей и взрослых интерес к книгам, истории и науке.">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="ru_RU">
 <link rel="canonical" href="https://maria.multogram.ru/">
@@ -94,7 +94,7 @@ h1 i{display:inline-block;font-weight:500;letter-spacing:-.037em;color:var(--acc
 .photo-count b{font-weight:500;color:#fff}
 .photo-nav button{background:#1c1c1c33}
 .track{width:76px;height:1px;background:#ffffff59;position:relative}
-.track::after{content:"";position:absolute;left:0;top:-.5px;height:2px;background:var(--accent);width:20%;transform:translateX(var(--index,0%));transition:transform .4s}
+.track::after{content:"";position:absolute;left:0;top:-.5px;height:2px;background:var(--accent);width:calc(100% / var(--photos,4));transform:translateX(var(--index,0%));transition:transform .4s}
 .heading{justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:clamp(39px,3.6vw,70px)}
 .heading>.under{margin-bottom:9px;border-bottom:1px solid var(--ink);padding-bottom:6px}
 .project-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(44px,4.4vw,74px) var(--gap)}
@@ -383,10 +383,133 @@ dialog[open]{animation:enter .25s both}
  .story .btn{font-size:14px;gap:14px;padding-inline:15px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Личная история */
+.origin{position:sticky;top:5vh;min-width:0}
+.origin .label,.book-words .label{color:#215e65}
+.origin h2{font-size:clamp(58px,6.3vw,113px);text-wrap:pretty}
+.origin h2 i,.book-words h2 i{color:#22646b}
+.origin .hook{font-size:clamp(18px,1.5vw,27px);letter-spacing:-.025em;line-height:1.4;max-width:39ch;text-wrap:pretty;margin:24px 0 34px}
+.about-art{position:static}
+.about-art img{aspect-ratio:1.6;object-position:50% 32%}
+.bio{counter-reset:chapter}
+.bio article{position:relative;counter-increment:chapter;padding:0 0 0 3.15em;font-size:clamp(16px,1.17vw,22px)}
+.bio article+article{border-top:1px solid var(--line);padding-top:clamp(21px,1.8vw,37px);margin-top:clamp(21px,1.8vw,37px)}
+.bio article::before{content:'0' counter(chapter);position:absolute;left:0;color:#296970;font:italic 500 1.85em/1 var(--serif);letter-spacing:-.05em}
+.bio article h3{font-size:clamp(23px,1.74vw,34px);text-wrap:pretty}
+.bio article p{margin-top:10px;color:#3a4344;line-height:1.52;letter-spacing:-.012em;text-wrap:pretty}
+.bio strong{color:#152e30;font-weight:550}
+.bio .inline{color:#153f43;text-decoration-color:#246a7085}
+.bio .details{margin-top:30px}
+.recognition{color:#dddfdf;margin-top:23px;max-width:50ch;font-size:clamp(16px,1.25vw,23px);letter-spacing:-.012em;text-wrap:pretty}
+.recognition .inline{text-decoration-color:var(--accent)}
+.recognition .inline:hover{color:var(--accent)}
+/* Моя сила */
+.skill-game{display:grid;grid-template-columns:.98fr 1.02fr;column-gap:clamp(48px,7vw,142px);padding-block:clamp(78px,7.1vw,135px);align-items:center}
+.skills-title{align-self:end}
+.skills-title h2{font-size:clamp(66px,7vw,138px)}
+.controller{grid-column:2;grid-row:1/3;min-width:0;width:100%}
+.progress-line,.score,.score-bars,.power{display:flex;align-items:center}
+.progress-line{justify-content:space-between;color:#eef4f6;margin-bottom:20px;letter-spacing:-.012em;font-size:clamp(15px,1.14vw,20px)}
+.score{font-size:.84em;color:var(--accent);gap:14px;font-variant-numeric:tabular-nums}
+.score-bars{gap:4px}
+.score-bars b{width:clamp(13px,1.25vw,23px);height:9px;background:#3c4246;transition:background .18s}
+.score-bars .lit{background:var(--accent)}
+.pad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.power{--tone:#85ced1;--shade:#153437;position:relative;background:#171c21;border:1px solid #39434c;box-shadow:0 4px #262d32;gap:clamp(12px,1.45vw,32px);border-radius:13px;text-align:left;line-height:1.22;letter-spacing:-.025em;font-weight:500;font-size:clamp(16px,1.32vw,24px);padding:clamp(20px,2.4vw,46px) 8.5%;min-height:clamp(116px,9.8vw,186px);transition:background .18s,transform .18s,border-color .18s,box-shadow .18s}
+.power:nth-child(2){--tone:#f3ca71;--shade:#392f1f}
+.power:nth-child(3){--tone:#ff9981;--shade:#40251f}
+.power:nth-child(4){--tone:#d1b7fe;--shade:#322742}
+.power .pixel{width:clamp(44px,4.2vw,84px);height:auto;overflow:visible;stroke:none;filter:drop-shadow(0 4px #080b0d77)}
+.power.found::after{content:"";position:absolute;top:13px;right:13px;width:8px;height:8px;background:var(--tone)}
+.power[aria-pressed="true"]{background:var(--shade);border-color:var(--tone);box-shadow:0 3px var(--tone)}
+.power:active{transform:translateY(4px);box-shadow:none}
+.power-wrap{align-self:start}
+.skills-copy{margin-top:clamp(30px,3.2vw,56px);display:grid}
+.skills-copy article{grid-area:1/1;min-width:0}
+.skills-copy article[hidden]{display:block!important;visibility:hidden;pointer-events:none}
+.skills-copy article:not([hidden]){animation:enter .26s both}
+.skills-copy h3{font-size:clamp(24px,1.82vw,33px)}
+.skills-copy p{font-size:clamp(16px,1.22vw,23px);max-width:51ch;line-height:1.55;color:#ced3d6;letter-spacing:-.012em;margin-top:12px;text-wrap:pretty}
+.next-level{color:var(--accent);margin-top:32px;border-bottom:1px solid;padding-bottom:5px}
+.controller.complete .score-bars .lit{background:#f7da8b}
+.controller.complete .score{color:#f7da8b}
+@media(hover:hover){
+ .power:hover{transform:translateY(-3px);border-color:var(--tone)}
+ .power:hover .pixel{transform:translateY(-2px)}
+}
+/* Лицевая обложка */
+.bookshelf{padding-bottom:clamp(80px,8vw,146px)}
+.book-jacket{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(45px,8vw,140px);padding:clamp(42px,5vw,95px) clamp(48px,7.5vw,138px);background:#e2edeb;border-radius:6px}
+.book-words p:not(.label){margin-top:20px;line-height:1.5;font-size:clamp(17px,1.35vw,26px);max-width:39ch;letter-spacing:-.018em;text-wrap:pretty}
+.book-words h2{font-size:clamp(52px,5.52vw,112px);margin-bottom:28px}
+.jacket{width:100%;max-width:570px;aspect-ratio:1;height:auto;object-fit:cover;object-position:right center;box-shadow:0 3px 0 #f8f7f3,0 5px 0 #847a8a,0 18px 35px -10px #1f303b54;border-radius:2px 5px 5px 2px;justify-self:center}
+@media(min-width:941px) and (max-width:1170px){
+ .skill-game{column-gap:4vw}
+ .power{padding:22px 5%;gap:10px}
+ .power .pixel{width:4vw}
+}
+@media(max-width:1180px){
+ nav{margin-left:0;gap:1.95vw}
+}
+@media(max-width:940px){
+ .origin{position:static}
+ .origin h2 br{display:none}
+ .origin .hook{max-width:58ch}
+ .about-art{margin-top:25px}
+ .about-art img{aspect-ratio:1.87}
+ .bio article{font-size:17px}
+ .skill-game{grid-template-columns:1fr;grid-template-rows:auto auto auto}
+ .controller{grid-row:2;grid-column:1;margin-top:34px}
+ .power{gap:20px;padding:19px 10%;min-height:104px;font-size:18px}
+ .power .pixel{width:55px}
+ .skills-copy p{max-width:62ch;font-size:17px}
+ .book-jacket{gap:5vw;padding:5vw}
+ .book-words p:not(.label){font-size:16px}
+ nav{gap:1.45vw;font-size:13px}
+}
+@media(max-width:760px){
+ nav{font-size:15px}
+ .menu-open nav a{font-size:clamp(25px,7.8vw,34px);padding-block:10px}
+ .origin .label{font-size:clamp(9px,2.5vw,12px);letter-spacing:.112em}
+ .origin h2{font-size:clamp(51px,11vw,66px);text-wrap:balance}
+ .origin h2 br{display:initial}
+ .origin .hook{font-size:18px;margin:20px 0 0}
+ .about-art img{aspect-ratio:1.47}
+ .bio article{padding-left:0;font-size:16px}
+ .bio article h3{font-size:21px;padding-left:36px;line-height:1.2}
+ .bio article::before{font-size:25px}
+ .skill-game{padding-block:64px}
+ .skills-title h2{font-size:clamp(56px,12.6vw,77px)}
+ .controller{margin-top:27px}
+ .pad{gap:12px}
+ .power{flex-direction:column;justify-content:center;text-align:center;padding:16px 4px 15px;gap:9px;font-size:clamp(15px,3.6vw,19px);border-radius:10px}
+ .power .pixel{width:46px}
+ .progress-line{margin-bottom:14px;font-size:14px}
+ .score{gap:9px}
+ .score-bars b{width:11px;height:8px}
+ .power.found::after{width:6px;height:6px;top:10px;right:10px}
+ .skills-copy{margin-top:35px}
+ .skills-copy p{font-size:16px;margin-top:10px}
+ .next-level{margin-top:22px}
+ .book-jacket{display:flex;flex-direction:column;align-items:flex-start;padding:32px 6vw 39px;gap:29px}
+ .book-words h2{font-size:clamp(42px,10.2vw,70px);margin-bottom:18px}
+ .book-words p:not(.label){margin-top:13px}
+ .jacket{max-width:380px;align-self:center}
+ .bookshelf{padding-bottom:68px}
+ .recognition{margin-top:18px;font-size:15px}
+ .dark .heading{align-items:flex-start}
+}
+@media(max-width:480px){.recognition{padding-right:0}.dark .heading h2{max-width:7em}.origin .label{gap:6px}}
+
+.skills-copy .inline{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}.skills-copy .inline:hover{color:white}
 </style>
 </head>
 <body>
 <svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+ <symbol id="pad-team" viewBox="0 0 20 20"><path fill="#5b9baf" d="M8 2h1v1h-1ZM9 2h1v1h-1ZM10 2h1v1h-1ZM11 2h1v1h-1ZM7 3h1v1h-1ZM12 3h1v1h-1ZM7 4h1v1h-1ZM12 4h1v1h-1ZM7 5h1v1h-1ZM12 5h1v1h-1ZM3 6h1v1h-1ZM4 6h1v1h-1ZM8 6h1v1h-1ZM9 6h1v1h-1ZM10 6h1v1h-1ZM11 6h1v1h-1ZM15 6h1v1h-1ZM16 6h1v1h-1ZM2 7h1v1h-1ZM5 7h1v1h-1ZM14 7h1v1h-1ZM17 7h1v1h-1ZM2 8h1v1h-1ZM5 8h1v1h-1ZM7 8h1v1h-1ZM12 8h1v1h-1ZM14 8h1v1h-1ZM17 8h1v1h-1ZM3 9h1v1h-1ZM4 9h1v1h-1ZM6 9h1v1h-1ZM13 9h1v1h-1ZM15 9h1v1h-1ZM16 9h1v1h-1ZM6 10h1v1h-1ZM13 10h1v1h-1ZM1 11h1v1h-1ZM2 11h1v1h-1ZM4 11h1v1h-1ZM6 11h1v1h-1ZM13 11h1v1h-1ZM15 11h1v1h-1ZM17 11h1v1h-1ZM18 11h1v1h-1ZM0 12h1v1h-1ZM5 12h1v1h-1ZM14 12h1v1h-1ZM19 12h1v1h-1ZM0 13h1v1h-1ZM5 13h1v1h-1ZM6 13h1v1h-1ZM13 13h1v1h-1ZM14 13h1v1h-1ZM19 13h1v1h-1ZM0 14h1v1h-1ZM5 14h1v1h-1ZM6 14h1v1h-1ZM13 14h1v1h-1ZM14 14h1v1h-1ZM19 14h1v1h-1ZM1 15h1v1h-1ZM2 15h1v1h-1ZM3 15h1v1h-1ZM4 15h1v1h-1ZM7 15h1v1h-1ZM8 15h1v1h-1ZM9 15h1v1h-1ZM10 15h1v1h-1ZM11 15h1v1h-1ZM12 15h1v1h-1ZM15 15h1v1h-1ZM16 15h1v1h-1ZM17 15h1v1h-1ZM18 15h1v1h-1ZM7 16h1v1h-1ZM8 16h1v1h-1ZM11 16h1v1h-1ZM12 16h1v1h-1ZM7 17h1v1h-1ZM8 17h1v1h-1ZM11 17h1v1h-1ZM12 17h1v1h-1Z"/><path fill="#a5ebef" d="M8 3h1v1h-1ZM9 3h1v1h-1ZM10 3h1v1h-1ZM11 3h1v1h-1ZM8 4h1v1h-1ZM9 4h1v1h-1ZM11 4h1v1h-1ZM8 5h1v1h-1ZM9 5h1v1h-1ZM11 5h1v1h-1ZM3 7h1v1h-1ZM4 7h1v1h-1ZM15 7h1v1h-1ZM16 7h1v1h-1ZM3 8h1v1h-1ZM8 8h1v1h-1ZM9 8h1v1h-1ZM10 8h1v1h-1ZM11 8h1v1h-1ZM15 8h1v1h-1ZM7 9h1v1h-1ZM8 9h1v1h-1ZM9 9h1v1h-1ZM10 9h1v1h-1ZM11 9h1v1h-1ZM12 9h1v1h-1ZM7 10h1v1h-1ZM8 10h1v1h-1ZM9 10h1v1h-1ZM10 10h1v1h-1ZM11 10h1v1h-1ZM12 10h1v1h-1ZM3 11h1v1h-1ZM7 11h1v1h-1ZM8 11h1v1h-1ZM9 11h1v1h-1ZM10 11h1v1h-1ZM11 11h1v1h-1ZM12 11h1v1h-1ZM16 11h1v1h-1ZM1 12h1v1h-1ZM2 12h1v1h-1ZM3 12h1v1h-1ZM4 12h1v1h-1ZM6 12h1v1h-1ZM7 12h1v1h-1ZM8 12h1v1h-1ZM9 12h1v1h-1ZM10 12h1v1h-1ZM11 12h1v1h-1ZM12 12h1v1h-1ZM13 12h1v1h-1ZM15 12h1v1h-1ZM16 12h1v1h-1ZM17 12h1v1h-1ZM18 12h1v1h-1ZM1 13h1v1h-1ZM2 13h1v1h-1ZM3 13h1v1h-1ZM4 13h1v1h-1ZM7 13h1v1h-1ZM8 13h1v1h-1ZM9 13h1v1h-1ZM10 13h1v1h-1ZM11 13h1v1h-1ZM12 13h1v1h-1ZM15 13h1v1h-1ZM16 13h1v1h-1ZM17 13h1v1h-1ZM18 13h1v1h-1ZM1 14h1v1h-1ZM2 14h1v1h-1ZM3 14h1v1h-1ZM4 14h1v1h-1ZM7 14h1v1h-1ZM8 14h1v1h-1ZM9 14h1v1h-1ZM10 14h1v1h-1ZM11 14h1v1h-1ZM12 14h1v1h-1ZM15 14h1v1h-1ZM16 14h1v1h-1ZM17 14h1v1h-1ZM18 14h1v1h-1Z"/><path fill="#e2ffff" d="M10 4h1v1h-1ZM10 5h1v1h-1ZM4 8h1v1h-1ZM16 8h1v1h-1Z"/></symbol>
+ <symbol id="pad-idea" viewBox="0 0 20 20"><path fill="#d68b46" d="M8 3h1v1h-1ZM9 3h1v1h-1ZM10 3h1v1h-1ZM11 3h1v1h-1ZM6 4h1v1h-1ZM7 4h1v1h-1ZM12 4h1v1h-1ZM13 4h1v1h-1ZM5 5h1v1h-1ZM15 5h1v1h-1ZM5 6h1v1h-1ZM14 6h1v1h-1ZM4 7h1v1h-1ZM16 7h1v1h-1ZM4 8h1v1h-1ZM15 8h1v1h-1ZM4 9h1v1h-1ZM15 9h1v1h-1ZM5 10h1v1h-1ZM14 10h1v1h-1ZM5 11h1v1h-1ZM6 11h1v1h-1ZM13 11h1v1h-1ZM14 11h1v1h-1ZM6 12h1v1h-1ZM7 12h1v1h-1ZM12 12h1v1h-1ZM13 12h1v1h-1ZM7 13h1v1h-1ZM12 13h1v1h-1ZM7 14h1v1h-1ZM8 14h1v1h-1ZM9 14h1v1h-1ZM10 14h1v1h-1ZM11 14h1v1h-1ZM12 14h1v1h-1Z"/><path fill="#ffd165" d="M8 4h1v1h-1ZM9 4h1v1h-1ZM10 4h1v1h-1ZM11 4h1v1h-1ZM6 5h1v1h-1ZM7 5h1v1h-1ZM8 5h1v1h-1ZM12 5h1v1h-1ZM13 5h1v1h-1ZM14 5h1v1h-1ZM6 6h1v1h-1ZM7 6h1v1h-1ZM9 6h1v1h-1ZM10 6h1v1h-1ZM11 6h1v1h-1ZM12 6h1v1h-1ZM13 6h1v1h-1ZM5 7h1v1h-1ZM6 7h1v1h-1ZM7 7h1v1h-1ZM9 7h1v1h-1ZM10 7h1v1h-1ZM11 7h1v1h-1ZM12 7h1v1h-1ZM13 7h1v1h-1ZM14 7h1v1h-1ZM15 7h1v1h-1ZM5 8h1v1h-1ZM6 8h1v1h-1ZM7 8h1v1h-1ZM8 8h1v1h-1ZM9 8h1v1h-1ZM10 8h1v1h-1ZM11 8h1v1h-1ZM12 8h1v1h-1ZM13 8h1v1h-1ZM14 8h1v1h-1ZM5 9h1v1h-1ZM6 9h1v1h-1ZM7 9h1v1h-1ZM8 9h1v1h-1ZM9 9h1v1h-1ZM10 9h1v1h-1ZM11 9h1v1h-1ZM12 9h1v1h-1ZM13 9h1v1h-1ZM14 9h1v1h-1ZM6 10h1v1h-1ZM7 10h1v1h-1ZM8 10h1v1h-1ZM9 10h1v1h-1ZM10 10h1v1h-1ZM11 10h1v1h-1ZM12 10h1v1h-1ZM13 10h1v1h-1ZM7 11h1v1h-1ZM8 11h1v1h-1ZM9 11h1v1h-1ZM10 11h1v1h-1ZM11 11h1v1h-1ZM12 11h1v1h-1ZM8 12h1v1h-1ZM9 12h1v1h-1ZM10 12h1v1h-1ZM11 12h1v1h-1ZM8 13h1v1h-1ZM9 13h1v1h-1ZM10 13h1v1h-1ZM11 13h1v1h-1Z"/><path fill="#fff4be" d="M9 0h1v1h-1ZM9 1h1v1h-1ZM3 2h1v1h-1ZM15 2h1v1h-1ZM4 3h1v1h-1ZM14 3h1v1h-1ZM9 5h1v1h-1ZM10 5h1v1h-1ZM11 5h1v1h-1ZM8 6h1v1h-1ZM8 7h1v1h-1ZM1 8h1v1h-1ZM2 8h1v1h-1ZM17 8h1v1h-1ZM18 8h1v1h-1Z"/><path fill="#c5d5e3" d="M7 15h1v1h-1ZM8 15h1v1h-1ZM9 15h1v1h-1ZM10 15h1v1h-1ZM11 15h1v1h-1ZM12 15h1v1h-1ZM8 17h1v1h-1ZM9 17h1v1h-1ZM10 17h1v1h-1ZM11 17h1v1h-1Z"/><path fill="#7591a9" d="M8 16h1v1h-1ZM9 16h1v1h-1ZM10 16h1v1h-1ZM11 16h1v1h-1ZM9 18h1v1h-1ZM10 18h1v1h-1Z"/></symbol>
+ <symbol id="pad-voice" viewBox="0 0 20 20"><path fill="#bd6758" d="M13 2h1v1h-1ZM11 3h1v1h-1ZM13 3h1v1h-1ZM9 4h1v1h-1ZM13 4h1v1h-1ZM7 5h1v1h-1ZM13 5h1v1h-1ZM6 6h1v1h-1ZM13 6h1v1h-1ZM3 7h1v1h-1ZM4 7h1v1h-1ZM5 7h1v1h-1ZM13 7h1v1h-1ZM1 8h1v1h-1ZM2 8h1v1h-1ZM5 8h1v1h-1ZM13 8h1v1h-1ZM1 9h1v1h-1ZM5 9h1v1h-1ZM14 9h1v1h-1ZM1 10h1v1h-1ZM5 10h1v1h-1ZM14 10h1v1h-1ZM1 11h1v1h-1ZM2 11h1v1h-1ZM5 11h1v1h-1ZM13 11h1v1h-1ZM3 12h1v1h-1ZM4 12h1v1h-1ZM5 12h1v1h-1ZM6 12h1v1h-1ZM13 12h1v1h-1ZM6 13h1v1h-1ZM8 13h1v1h-1ZM13 13h1v1h-1ZM6 14h1v1h-1ZM10 14h1v1h-1ZM13 14h1v1h-1ZM7 15h1v1h-1ZM12 15h1v1h-1ZM13 15h1v1h-1ZM7 16h1v1h-1ZM6 17h1v1h-1ZM7 17h1v1h-1Z"/><path fill="#ff9981" d="M12 3h1v1h-1ZM10 4h1v1h-1ZM11 4h1v1h-1ZM12 4h1v1h-1ZM8 5h1v1h-1ZM9 5h1v1h-1ZM10 5h1v1h-1ZM11 5h1v1h-1ZM12 5h1v1h-1ZM7 6h1v1h-1ZM8 6h1v1h-1ZM9 6h1v1h-1ZM12 6h1v1h-1ZM6 7h1v1h-1ZM7 7h1v1h-1ZM8 7h1v1h-1ZM12 7h1v1h-1ZM6 8h1v1h-1ZM7 8h1v1h-1ZM8 8h1v1h-1ZM12 8h1v1h-1ZM6 9h1v1h-1ZM7 9h1v1h-1ZM8 9h1v1h-1ZM9 9h1v1h-1ZM10 9h1v1h-1ZM11 9h1v1h-1ZM12 9h1v1h-1ZM13 9h1v1h-1ZM6 10h1v1h-1ZM7 10h1v1h-1ZM8 10h1v1h-1ZM9 10h1v1h-1ZM10 10h1v1h-1ZM11 10h1v1h-1ZM12 10h1v1h-1ZM13 10h1v1h-1ZM6 11h1v1h-1ZM7 11h1v1h-1ZM8 11h1v1h-1ZM9 11h1v1h-1ZM10 11h1v1h-1ZM11 11h1v1h-1ZM12 11h1v1h-1ZM7 12h1v1h-1ZM8 12h1v1h-1ZM9 12h1v1h-1ZM10 12h1v1h-1ZM11 12h1v1h-1ZM12 12h1v1h-1ZM9 13h1v1h-1ZM10 13h1v1h-1ZM11 13h1v1h-1ZM12 13h1v1h-1ZM11 14h1v1h-1ZM12 14h1v1h-1Z"/><path fill="#ffe3bd" d="M17 3h1v1h-1ZM16 4h1v1h-1ZM10 6h1v1h-1ZM11 6h1v1h-1ZM9 7h1v1h-1ZM10 7h1v1h-1ZM11 7h1v1h-1ZM9 8h1v1h-1ZM10 8h1v1h-1ZM11 8h1v1h-1ZM16 8h1v1h-1ZM17 8h1v1h-1ZM18 8h1v1h-1ZM16 11h1v1h-1ZM17 12h1v1h-1Z"/><path fill="#fff0e7" d="M3 8h1v1h-1ZM4 8h1v1h-1ZM2 9h1v1h-1ZM3 9h1v1h-1ZM4 9h1v1h-1ZM2 10h1v1h-1ZM3 10h1v1h-1ZM4 10h1v1h-1ZM3 11h1v1h-1ZM4 11h1v1h-1ZM4 13h1v1h-1ZM5 13h1v1h-1ZM4 14h1v1h-1ZM5 14h1v1h-1ZM5 15h1v1h-1ZM6 15h1v1h-1ZM5 16h1v1h-1ZM6 16h1v1h-1Z"/></symbol>
+ <symbol id="pad-finish" viewBox="0 0 20 20"><path fill="#8492b1" d="M3 3h1v1h-1ZM4 3h1v1h-1ZM3 4h1v1h-1ZM4 4h1v1h-1ZM3 5h1v1h-1ZM4 5h1v1h-1ZM3 6h1v1h-1ZM4 6h1v1h-1ZM3 7h1v1h-1ZM4 7h1v1h-1ZM3 8h1v1h-1ZM4 8h1v1h-1ZM3 9h1v1h-1ZM4 9h1v1h-1ZM3 10h1v1h-1ZM4 10h1v1h-1ZM3 11h1v1h-1ZM4 11h1v1h-1ZM3 12h1v1h-1ZM4 12h1v1h-1ZM3 13h1v1h-1ZM4 13h1v1h-1ZM3 14h1v1h-1ZM4 14h1v1h-1ZM3 15h1v1h-1ZM4 15h1v1h-1ZM3 16h1v1h-1ZM4 16h1v1h-1ZM1 18h1v1h-1ZM2 18h1v1h-1ZM3 18h1v1h-1ZM4 18h1v1h-1ZM5 18h1v1h-1ZM6 18h1v1h-1Z"/><path fill="#d1b7fe" d="M6 3h1v1h-1ZM7 3h1v1h-1ZM8 3h1v1h-1ZM9 3h1v1h-1ZM5 4h1v1h-1ZM6 4h1v1h-1ZM7 4h1v1h-1ZM8 4h1v1h-1ZM9 4h1v1h-1ZM10 4h1v1h-1ZM15 4h1v1h-1ZM16 4h1v1h-1ZM17 4h1v1h-1ZM18 4h1v1h-1ZM5 5h1v1h-1ZM6 5h1v1h-1ZM9 5h1v1h-1ZM10 5h1v1h-1ZM13 5h1v1h-1ZM14 5h1v1h-1ZM17 5h1v1h-1ZM18 5h1v1h-1ZM5 6h1v1h-1ZM6 6h1v1h-1ZM9 6h1v1h-1ZM10 6h1v1h-1ZM13 6h1v1h-1ZM14 6h1v1h-1ZM17 6h1v1h-1ZM18 6h1v1h-1ZM7 7h1v1h-1ZM8 7h1v1h-1ZM11 7h1v1h-1ZM12 7h1v1h-1ZM15 7h1v1h-1ZM16 7h1v1h-1ZM7 8h1v1h-1ZM8 8h1v1h-1ZM11 8h1v1h-1ZM12 8h1v1h-1ZM15 8h1v1h-1ZM16 8h1v1h-1ZM5 9h1v1h-1ZM6 9h1v1h-1ZM9 9h1v1h-1ZM10 9h1v1h-1ZM13 9h1v1h-1ZM14 9h1v1h-1ZM17 9h1v1h-1ZM18 9h1v1h-1ZM5 10h1v1h-1ZM6 10h1v1h-1ZM9 10h1v1h-1ZM10 10h1v1h-1ZM13 10h1v1h-1ZM14 10h1v1h-1ZM17 10h1v1h-1ZM18 10h1v1h-1ZM9 11h1v1h-1ZM10 11h1v1h-1ZM11 11h1v1h-1ZM12 11h1v1h-1Z"/><path fill="#f2f5ff" d="M3 1h1v1h-1ZM4 1h1v1h-1ZM2 2h1v1h-1ZM3 2h1v1h-1ZM4 2h1v1h-1ZM5 2h1v1h-1ZM2 17h1v1h-1ZM3 17h1v1h-1ZM4 17h1v1h-1ZM5 17h1v1h-1Z"/><path fill="#67558b" d="M7 5h1v1h-1ZM8 5h1v1h-1ZM11 5h1v1h-1ZM12 5h1v1h-1ZM15 5h1v1h-1ZM16 5h1v1h-1ZM7 6h1v1h-1ZM8 6h1v1h-1ZM11 6h1v1h-1ZM12 6h1v1h-1ZM15 6h1v1h-1ZM16 6h1v1h-1ZM5 7h1v1h-1ZM6 7h1v1h-1ZM9 7h1v1h-1ZM10 7h1v1h-1ZM13 7h1v1h-1ZM14 7h1v1h-1ZM17 7h1v1h-1ZM18 7h1v1h-1ZM5 8h1v1h-1ZM6 8h1v1h-1ZM9 8h1v1h-1ZM10 8h1v1h-1ZM13 8h1v1h-1ZM14 8h1v1h-1ZM17 8h1v1h-1ZM18 8h1v1h-1ZM7 9h1v1h-1ZM8 9h1v1h-1ZM11 9h1v1h-1ZM12 9h1v1h-1ZM15 9h1v1h-1ZM16 9h1v1h-1ZM7 10h1v1h-1ZM8 10h1v1h-1ZM11 10h1v1h-1ZM12 10h1v1h-1ZM15 10h1v1h-1ZM16 10h1v1h-1Z"/></symbol>
  <symbol id="diag" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
  <symbol id="right" viewBox="0 0 24 24"><path d="M2.8 12h18M13 4.5l7.7 7.5-7.7 7.5"/></symbol>
  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
@@ -394,11 +517,11 @@ dialog[open]{animation:enter .25s both}
  <symbol id="star" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M16 0C17.6 12.9 19.1 14.4 32 16 19.1 17.6 17.6 19.1 16 32 14.4 19.1 12.9 17.6 0 16 12.9 14.4 14.4 12.9 16 0Z"/></symbol>
  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" height="13" width="13" rx="2"/><path d="M5 16c-1.4 0-2-.8-2-2V5c0-1.3.7-2 2-2h9c1.3 0 2 .7 2 2"/></symbol>
 </svg>
-<a class="skip" href="#projects">К содержанию</a>
+<a class="skip" href="#about">К содержанию</a>
 <header id="top">
  <div class="wrap bar">
   <a class="monogram" href="#top" aria-label="Мария Фёдорова, в начало">М<span>Ф</span></a>
-  <nav id="nav" aria-label="Основная навигация"><a href="#about">Обо мне</a><a href="#projects">Проекты</a><a href="#community">Инициативы</a><a href="#awards">Награды</a><a href="#media">Медиа</a><a class="mobile-link" href="#contact">Связаться <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></nav>
+  <nav id="nav" aria-label="Основная навигация"><a href="#about">Обо мне</a><a href="#strengths">Моя сила</a><a href="#projects">Проекты</a><a href="#community">Инициативы</a><a href="#books">Книги</a><a href="#awards">Награды</a><a href="#media">Медиа</a><a class="mobile-link" href="#contact">Связаться <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></nav>
   <a class="btn outline" href="#contact">Связаться <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a>
   <button id="menu" type="button" aria-expanded="false" aria-label="Открыть меню" aria-controls="nav"><span></span><span></span></button>
  </div>
@@ -409,20 +532,108 @@ dialog[open]{animation:enter .25s both}
   <img class="portrait speech current" src="meeting.webp?v=83904b54ff" alt="Мария Фёдорова на встрече Российского общества «Знание» на ВДНХ" fetchpriority="high">
   <img class="portrait laureate" loading="lazy" fetchpriority="low" src="laureate.webp" alt="Мария с наградой на Российской креативной неделе. Топ-25 продюсеров 2025 года с проектом «МультиЗнания»" aria-hidden="true">
   <img class="portrait studio" loading="lazy" fetchpriority="low" src="turquoise.webp" alt="Мария в полосатом костюме и розовых очках на бирюзовом фоне" aria-hidden="true">
-  <img class="portrait" loading="lazy" fetchpriority="low" src="maria.webp" alt="Чёрно-белый портрет Марии Фёдоровой в фотостудии" aria-hidden="true">
   <img class="portrait stage" loading="lazy" fetchpriority="low" src="stage.webp" alt="Выступление на марафоне «Знание.Книги»" aria-hidden="true">
  </div>
  <div class="wrap intro">
   <div class="intro-text">
    <p class="label"><svg aria-hidden="true" class="star"><use href="#star"/></svg> <span>Медиаменеджер и&nbsp;медиатехнолог</span></p>
    <h1 id="title">Мария<br><i>Фёдорова</i></h1>
-   <p class="lead">Создатель и&nbsp;генеральный директор студии <a class="inline" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/">«Мультограм»</a>. Вместе с&nbsp;командой создаю мультфильмы, которые пробуждают у&nbsp;детей интерес к&nbsp;книгам, истории и&nbsp;науке.</p>
-   <div class="actions"><a class="btn primary" href="#contact">Обсудить проект <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a><a class="under" href="#projects">Мои проекты <svg aria-hidden="true" class="down"><use href="#right"/></svg></a></div>
+   <p class="lead">Создатель и&nbsp;генеральный директор студии <a class="inline" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/">«Мультограм»</a>. Вместе с&nbsp;командой создаю проекты, которые пробуждают у&nbsp;детей и&nbsp;взрослых интерес к&nbsp;книгам, истории и&nbsp;науке.</p>
+   <div class="actions"><a class="btn primary" href="#contact">Обсудить проект <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a><a class="under" href="#about">Моя история <svg aria-hidden="true" class="down"><use href="#right"/></svg></a></div>
   </div>
   <div class="photo-nav">
-   <span class="photo-count" aria-live="polite" aria-atomic="true"><span class="sr">Фотография </span><b>01</b><span class="sr"> из </span><span class="track"></span>05</span>
+   <span class="photo-count" aria-live="polite" aria-atomic="true"><span class="sr">Фотография </span><b>01</b><span class="sr"> из </span><span class="track"></span><span class="photo-total">04</span></span>
    <button data-slide="-1" class="circle" aria-label="Предыдущая фотография"><svg aria-hidden="true" class="left"><use href="#right"/></svg></button>
    <button data-slide="1" class="circle" aria-label="Следующая фотография"><svg aria-hidden="true" class="right"><use href="#right"/></svg></button>
+  </div>
+ </div>
+</section>
+<section class="about" id="about" aria-labelledby="my-story">
+ <div class="wrap space split">
+  <div class="origin">
+   <p class="label"><svg aria-hidden="true" class="star"><use href="#star"/></svg> Предприниматель-инноватор</p>
+   <h2 id="my-story">Я продюсер <br><i>по жизни</i></h2>
+   <p class="hook">Как увлечь книгой того, кто не&nbsp;выпускает из&nbsp;рук телефон? Сначала мы сняли мультфильм. А&nbsp;потом я&nbsp;придумала, как в&nbsp;книгу сыграть.</p>
+   <figure class="about-art"><img src="togetherlive.webp" loading="lazy" alt="Мария и Владимир Фёдоровы на просветительском марафоне"><figcaption>Мария и Владимир Фёдоровы <span>«Знание.Книги»</span></figcaption></figure>
+  </div>
+  <div class="bio">
+   <article>
+    <h3>Всё началось с музыки</h3>
+    <p>В&nbsp;2015 году я&nbsp;открыла музыкальный продюсерский центр PMPEOPLE. Работала с&nbsp;18&nbsp;артистами, организовывала концерты и&nbsp;туры. Здесь я&nbsp;научилась слышать, чем каждый отличается от&nbsp;других, и&nbsp;собирать вокруг него команду.</p>
+   </article>
+   <article>
+    <h3>Биотехнологии и «Сколково»</h3>
+    <p>Я&nbsp;<strong>экс-резидент «Сколково»</strong>. В&nbsp;2016–2018 годах я&nbsp;совмещала работу с&nbsp;артистами и&nbsp;руководство биотехнологическим стартапом НИЦ «МиТ».</p>
+   </article>
+   <article>
+    <h3>Как родилась «Мультиратура»</h3>
+    <p>В&nbsp;2020 году мы с&nbsp;Владимиром Фёдоровым основали «Мультограм». С&nbsp;«Маленького принца» началась наша «Мультиратура». Мы пересказывали классику с&nbsp;юмором, чтобы зрителю захотелось открыть книгу. Но&nbsp;как сделать так, чтобы она сразу оказалась под рукой?</p>
+   </article>
+   <article>
+    <h3>420 NFT с подпиской на книги</h3>
+    <p>В&nbsp;2023 году я&nbsp;спродюсировала <a class="inline" target="_blank" rel="noopener noreferrer" href="https://ru.beincrypto.com/multogram-mariya-fedorova/">NFT-коллекцию «Мультиратура»</a>. Вместе с&nbsp;ВКонтакте и&nbsp;сервисом «Строки» мы выпустили 420&nbsp;токенов. Выбираешь любимого героя и&nbsp;вместе с&nbsp;ним получаешь подписку на&nbsp;книги.</p>
+   </article>
+   <article>
+    <h3>Семь книг. Семь мини-игр.</h3>
+    <p>А&nbsp;что, если дать зрителю самому поучаствовать в&nbsp;сюжете? В&nbsp;2026 году я&nbsp;стала геймдизайнером и&nbsp;создала <a class="inline" target="_blank" rel="noopener noreferrer" href="https://vk.ru/app54720627">«Мультиратуру» для VK&nbsp;Mini&nbsp;Apps</a>. Для каждой из&nbsp;семи книг я&nbsp;придумала свою игру и&nbsp;три уровня сложности.</p>
+   </article>
+   <div class="details">
+    <details><summary>Образование <svg aria-hidden="true" class="plus"><use href="#plus"/></svg></summary>
+     <dl>
+      <dt>2026 · Мастерская новых медиа</dt><dd>Выпускница программы «Стратегические коммуникации» (Стратком).</dd>
+      <dt>МГУ имени М. В. Ломоносова</dt><dd>Курс Николая Картозии «Креативный продюсер».</dd>
+      <dt>Cartier Women’s Initiative Academy</dt><dd>Участница программы 2023 года.</dd>
+      <dt>«Спичка»</dt><dd>Школа ораторского мастерства.</dd>
+      <dt>СГСЭУ</dt><dd>Высшее образование по специальности «Мировая экономика».</dd>
+     </dl>
+    </details>
+    <details><summary>Опыт работы <svg aria-hidden="true" class="plus"><use href="#plus"/></svg></summary>
+     <dl>
+      <dt>С 2020 · «Мультограм»</dt><dd>Сооснователь и генеральный директор. Продюсирую сериалы, музыкальные клипы и анимационные вставки. Среди работ студии — «МультУчёные», «Капибара Капи», клип для Бьянки, концертные заставки для группы PAIN, анимация для «МегаФона» и шоу «Однажды в России».</dd>
+      <dt>2015–2021 · PMPEOPLE</dt><dd>Основатель и руководитель музыкального продюсерского центра. Работала с 18 артистами, занималась продвижением, концертами и турами. Создала курс по продвижению с нуля.</dd>
+      <dt>2016–2018 · НИЦ «МиТ»</dt><dd>Генеральный директор биотехнологического стартапа, резидента «Сколково».</dd>
+      <dt>2014–2016 · ЗАО «СпецАвто»</dt><dd>Директор по маркетингу. Развивала сотрудничество с партнёрами в Южной Корее и Кремниевой долине.</dd>
+     </dl>
+    </details>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="strengths" class="dark" aria-labelledby="my-skills">
+ <div class="wrap skill-game">
+  <div class="skills-title">
+   <p class="label"><svg aria-hidden="true" class="star"><use href="#star"/></svg> Навыки продюсера</p>
+   <h2 id="my-skills">Моя <i>сила</i></h2>
+  </div>
+  <div class="controller">
+   <div class="progress-line"><span>Выбери навык</span><div class="score" role="status"><span class="sr">Открыто навыков </span><span id="tally">1 из 4</span><span class="score-bars" aria-hidden="true"><b class="lit"></b><b></b><b></b><b></b></span></div></div>
+   <div class="pad" role="group" aria-label="Мои навыки">
+    <button class="power found" aria-pressed="true" aria-controls="talent-1"><svg class="pixel" aria-hidden="true" viewBox="0 0 20 20" shape-rendering="crispEdges"><use href="#pad-team"/></svg><span>Собираю<br>команды</span></button>
+    <button class="power" aria-pressed="false" aria-controls="talent-2"><svg class="pixel" aria-hidden="true" viewBox="0 0 20 20" shape-rendering="crispEdges"><use href="#pad-idea"/></svg><span>Придумываю<br>новое</span></button>
+    <button class="power" aria-pressed="false" aria-controls="talent-3"><svg class="pixel" aria-hidden="true" viewBox="0 0 20 20" shape-rendering="crispEdges"><use href="#pad-voice"/></svg><span>Продвигаю<br>проекты</span></button>
+    <button class="power" aria-pressed="false" aria-controls="talent-4"><svg class="pixel" aria-hidden="true" viewBox="0 0 20 20" shape-rendering="crispEdges"><use href="#pad-finish"/></svg><span>Довожу<br>до конца</span></button>
+   </div>
+  </div>
+  <div class="power-wrap">
+   <div class="skills-copy" aria-live="polite" aria-atomic="true">
+    <article id="talent-1">
+     <h3>Собираю команды</h3>
+     <p>В&nbsp;PMPEOPLE я&nbsp;собирала команды для артистов и&nbsp;концертных туров. Потом объединила авторов и&nbsp;аниматоров, чтобы выпускать мультфильмы. И&nbsp;сегодня под каждый новый проект я&nbsp;заново подбираю людей&nbsp;— от&nbsp;сценариста до&nbsp;звукорежиссёра.</p>
+    </article>
+    <article id="talent-2" hidden>
+     <h3>Придумываю новое</h3>
+     <p>Я&nbsp;инноватор по&nbsp;жизни. Люблю придумывать, что ещё может получиться из&nbsp;одной идеи. Герои нашего мультсериала «Мультиратура» стали <a class="inline" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/work#rec625451578">NFT-коллекцией с&nbsp;подпиской на&nbsp;книги</a>. А&nbsp;потом я&nbsp;придумала <a class="inline" target="_blank" rel="noopener noreferrer" href="https://vk.ru/app54720627">семь мини-игр по&nbsp;классике</a> для VK&nbsp;Mini&nbsp;Apps.</p>
+    </article>
+    <article id="talent-3" hidden>
+     <h3>Продвигаю проекты</h3>
+     <p>Я&nbsp;специалист по&nbsp;продвижению проектов. Начинала с&nbsp;музыки&nbsp;— продвигала артистов в&nbsp;интернете и&nbsp;организовывала концертные туры. Сегодня продвигаю видео. За&nbsp;2020–2026 годы «МультиЗнания» собрали около 100&nbsp;млн просмотров в&nbsp;онлайн-кинотеатрах и&nbsp;соцсетях.</p>
+    </article>
+    <article id="talent-4" hidden>
+     <h3>Довожу до конца</h3>
+     <p>Как управлять луноходом с&nbsp;Земли? Для зрителя это десять минут у&nbsp;экрана. Для меня&nbsp;— работа с&nbsp;командой от&nbsp;первого наброска сценария до&nbsp;премьеры. Так мы выпустили пять серий «Изобретариума».</p>
+    </article>
+   </div>
+   <a class="under next-level" href="#projects"><span>К моим проектам</span> <svg aria-hidden="true" class="down"><use href="#right"/></svg></a>
   </div>
  </div>
 </section>
@@ -468,38 +679,6 @@ dialog[open]{animation:enter .25s both}
   <p>В мультсериале «Мультиратура» мы пересказываем русскую классику с юмором. В игре по его мотивам зритель сам становится участником событий.</p><p>Я создала игру для VK Mini Apps и разработала правила для каждой из семи книг. Выберите книгу и один из трёх уровней сложности. Играть можно прямо во ВКонтакте.</p><a class="btn black" target="_blank" rel="noopener noreferrer" href="https://vk.ru/app54720627">Играть в VK <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></div></template>
   <a class="under project-link" target="_blank" rel="noopener noreferrer" href="https://vk.ru/app54720627" aria-label="Играть в VK — Мультиратура">Играть в VK <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></div></div>
 </section>
-<section class="about" id="about">
- <div class="wrap space split">
-  <figure class="about-art"><img src="togetherlive.webp" loading="lazy" alt="Мария и Владимир Фёдоровы на просветительском марафоне"><figcaption>Мария и Владимир Фёдоровы <span>«Знание.Книги»</span></figcaption></figure>
-  <div class="bio">
-   <p class="label"><svg aria-hidden="true" class="star"><use href="#star"/></svg> Обо мне</p>
-   <h2>Как я пришла <br><i>в анимацию</i></h2>
-   <p>Мой путь в&nbsp;продюсировании начался с&nbsp;музыки. Я&nbsp;основала музыкальный продюсерский центр PMPEOPLE, где работала с&nbsp;18&nbsp;артистами, организовывала концерты и&nbsp;туры.</p>
-   <p>Я&nbsp;предприниматель-инноватор и&nbsp;экс-резидент «Сколково». В&nbsp;2016–2018 годах руководила биотехнологическим стартапом НИЦ «МиТ».</p>
-   <p>В&nbsp;2020 году мы с&nbsp;Владимиром Фёдоровым основали студию «Мультограм». В&nbsp;2025-м с&nbsp;проектом «МультиЗнания» я&nbsp;вошла в&nbsp;<a class="inline" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/tpost/2ff8bk46c1-prodyuser-multiznaniya-voshel-v-top-25-p">топ-25 креативных продюсеров России</a>.</p>
-   <p>Мне интересно, как одна история живёт в&nbsp;разных форматах. «Мультиратура» начиналась с&nbsp;коротких мультфильмов по&nbsp;классике. В&nbsp;2023 году вместе с&nbsp;ВКонтакте и&nbsp;книжным сервисом «Строки» мы выпустили <a class="inline" target="_blank" rel="noopener noreferrer" href="https://ru.beincrypto.com/multogram-mariya-fedorova/">NFT-коллекцию</a>. А&nbsp;в&nbsp;2026-м я&nbsp;создала <a class="inline" target="_blank" rel="noopener noreferrer" href="https://vk.ru/app54720627">игру для VK&nbsp;Mini&nbsp;Apps</a> и&nbsp;как геймдизайнер придумала для каждой из&nbsp;семи книг свою мини-игру.</p>
-   <div class="details">
-    <details open><summary>Образование <svg aria-hidden="true" class="plus"><use href="#plus"/></svg></summary>
-     <dl>
-      <dt>2026 · Мастерская новых медиа</dt><dd>Выпускница программы «Стратегические коммуникации» (Стратком).</dd>
-      <dt>МГУ имени М. В. Ломоносова</dt><dd>Курс Николая Картозии «Креативный продюсер».</dd>
-      <dt>Cartier Women’s Initiative Academy</dt><dd>Участница программы 2023 года.</dd>
-      <dt>«Спичка»</dt><dd>Школа ораторского мастерства.</dd>
-      <dt>СГСЭУ</dt><dd>Высшее образование по специальности «Мировая экономика».</dd>
-     </dl>
-    </details>
-    <details><summary>Опыт работы <svg aria-hidden="true" class="plus"><use href="#plus"/></svg></summary>
-     <dl>
-      <dt>С 2020 · «Мультограм»</dt><dd>Сооснователь и генеральный директор. Продюсирую сериалы, музыкальные клипы и анимационные вставки. Среди работ студии — «МультУчёные», «Капибара Капи», клип для Бьянки, концертные заставки для группы PAIN, анимация для «МегаФона» и шоу «Однажды в России».</dd>
-      <dt>2015–2021 · PMPEOPLE</dt><dd>Основатель и руководитель музыкального продюсерского центра. Работала с 18 артистами, занималась продвижением, концертами и турами. Создала курс по продвижению с нуля.</dd>
-      <dt>2016–2018 · НИЦ «МиТ»</dt><dd>Генеральный директор биотехнологического стартапа, резидента «Сколково».</dd>
-      <dt>2014–2016 · ЗАО «СпецАвто»</dt><dd>Директор по маркетингу. Развивала сотрудничество с партнёрами в Южной Корее и Кремниевой долине.</dd>
-     </dl>
-    </details>
-   </div>
-  </div>
- </div>
-</section>
 <section id="community" class="wrap space split">
  <div class="public-copy">
   <p class="label"><svg aria-hidden="true" class="star"><use href="#star"/></svg> Инициативы</p>
@@ -518,11 +697,22 @@ dialog[open]{animation:enter .25s both}
   <figcaption><a target="_blank" rel="noopener noreferrer" href="https://multogram.ru/tpost/9xrtn2ndv1-prodyuser-studii-vipusknik-stratkom-mnm">Выпуск «Страткома» · Мастерская новых медиа, 2026 <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></figcaption>
  </figure>
 </section>
+<section class="wrap bookshelf" id="books" aria-labelledby="my-books">
+ <div class="book-jacket">
+  <div class="book-words">
+   <p class="label"><svg aria-hidden="true" class="star"><use href="#star"/></svg> Моё хобби</p>
+   <h2 id="my-books">Пишу книги<br><i>о дочке</i></h2>
+   <p>Обычно я&nbsp;ищу героев для мультфильмов в&nbsp;книгах. А&nbsp;главная героиня моих собственных книг живёт со&nbsp;мной.</p>
+   <p>В&nbsp;2026 году я&nbsp;выпустила три книги о&nbsp;дочке. Одна из&nbsp;них&nbsp;— «Иванка и&nbsp;волшебное „Пора домой“».</p>
+  </div>
+  <img class="jacket" src="ivanka.webp" loading="lazy" alt="Обложка книги «Иванка и волшебное „Пора домой“». Девочка в ночном колпаке заглядывает в лес.">
+ </div>
+</section>
 <section id="awards" class="dark">
  <div class="wrap space">
   <p class="label"><svg aria-hidden="true" class="star"><use href="#star"/></svg> Личные достижения и успехи команды</p>
   <div class="heading">
-   <h2>Награды <i>и благодарности</i></h2>
+   <div><h2>Награды <i>и благодарности</i></h2><p class="recognition">В&nbsp;2025 году с&nbsp;«МультиЗнаниями» я&nbsp;вошла в&nbsp;<a class="inline" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/tpost/2ff8bk46c1-prodyuser-multiznaniya-voshel-v-top-25-p">топ-25 креативных продюсеров России</a>.</p></div>
    <div class="award-nav"><button class="circle" id="back" aria-label="Предыдущие награды"><svg aria-hidden="true" class="left"><use href="#right"/></svg></button><button class="circle" id="forward" aria-label="Следующие награды"><svg aria-hidden="true" class="right"><use href="#right"/></svg></button></div>
   </div>
   <div class="shelf" id="shelf">
@@ -651,7 +841,7 @@ dialog[open]{animation:enter .25s both}
  <div class="wrap space">
   <p class="label"><svg aria-hidden="true" class="star"><use href="#star"/></svg> Сотрудничество</p>
   <h2>Обсудим <i>проект?</i></h2>
-  <p>Предложите партнёрство со&nbsp;студией, закажите мультфильм или&nbsp;пригласите меня на&nbsp;интервью.</p>
+  <p>Расскажите, кого вы хотите увлечь своей историей. Вместе решим, какой она станет&nbsp;— мультфильмом, сериалом или&nbsp;игрой. Я&nbsp;также открыта для интервью и&nbsp;выступлений.</p>
   <div class="contact-row">
    <a href="mailto:multogram@mail.ru" class="address">multogram@mail.ru <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a>
    <button class="circle" id="copy-mail" aria-label="Скопировать адрес почты" title="Скопировать адрес почты"><svg aria-hidden="true" class="copy"><use href="#copy"/></svg></button>
@@ -714,6 +904,8 @@ dialog[open]{animation:enter .25s both}
     },{passive:true});
   }
   const photos=all('.portrait');
+  find('.photo-total').textContent=two(photos.length);
+  find('.track').style.setProperty('--photos',photos.length);
   let slide=0;
   function move(delta){
     slide=wrap(slide+delta,photos.length);
@@ -726,6 +918,34 @@ dialog[open]{animation:enter .25s both}
   }
   all('[data-slide]').forEach(b=>b.onclick=()=>move(Number(b.dataset.slide)));
   swipe(find('.hero'),move);
+
+  const powers=all('.power'), bars=all('.score-bars b'), unlocked=new Set([0]);
+  function selectPower(n){
+    unlocked.add(n);
+    powers.forEach((button,i)=>{
+      button.setAttribute('aria-pressed',String(i===n));
+      button.classList.toggle('found',unlocked.has(i));
+      document.getElementById(button.getAttribute('aria-controls')).hidden=i!==n;
+      bars[i].classList.toggle('lit',i<unlocked.size);
+    });
+    find('#tally').textContent=unlocked.size+' из '+powers.length;
+    if(unlocked.size===powers.length){
+      find('.progress-line>span').textContent='Все навыки открыты';
+      find('.controller').classList.add('complete');
+      find('.next-level span').textContent='Смотреть проекты';
+    }
+  }
+  powers.forEach((button,i)=>{
+    button.onclick=()=>selectPower(i);
+    button.onkeydown=e=>{
+      const step={ArrowLeft:-1,ArrowRight:1,ArrowUp:-2,ArrowDown:2}[e.key];
+      if(!step)return;
+      e.preventDefault();
+      const n=wrap(i+step,powers.length);
+      powers[n].focus();
+      selectPower(n);
+    };
+  });
 
   const info=find('#project-info'), project=find('#project-dialog');
   all('.project').forEach(b=>b.onclick=()=>{
