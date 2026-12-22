@@ -13,7 +13,8 @@
 <link rel="canonical" href="https://maria.multogram.ru/">
 <meta property="og:url" content="https://maria.multogram.ru/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111111'/%3E%3Ctext x='6' y='49' font-family='Georgia,serif' font-style='italic' font-size='51' fill='%2385ced1'%3EM%3C/text%3E%3C/svg%3E">
-<link rel="preload" as="image" href="meeting.webp?v=83904b54ff" fetchpriority="high">
+<link rel="preload" as="image" href="meeting-mobile.webp?v=ba0a0b28a8" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" href="meeting.webp?v=f8eca572bb" media="(min-width:761px)" fetchpriority="high">
 <style>@font-face{font-family:Golos;font-style:normal;font-weight:400 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;src:url(golos-text-cyrillic-wght-normal.woff2) format("woff2")}
 @font-face{font-family:Golos;font-style:normal;font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;src:url(golos-text-latin-wght-normal.woff2) format("woff2")}
 @font-face{font-family:Cormorant;font-style:normal;font-weight:300 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;src:url(cormorant-garamond-cyrillic-wght-normal.woff2) format("woff2")}
@@ -398,6 +399,9 @@ dialog[open]{animation:enter .25s both}
 .bio article h3{font-size:clamp(23px,1.74vw,34px);text-wrap:pretty}
 .bio article p{margin-top:10px;color:#3a4344;line-height:1.52;letter-spacing:-.012em;text-wrap:pretty}
 .bio strong{color:#152e30;font-weight:550}
+.bio dt strong{font-weight:700}
+.bio .short-course,.bio .short-course+dd{display:inline}
+.bio dd:has(+.short-course){margin-bottom:16px}
 .bio .inline{color:#153f43;text-decoration-color:#246a7085}
 .bio .details{margin-top:30px}
 .recognition{color:#dddfdf;margin-top:23px;max-width:50ch;font-size:clamp(16px,1.25vw,23px);letter-spacing:-.012em;text-wrap:pretty}
@@ -529,10 +533,10 @@ dialog[open]{animation:enter .25s both}
 <main>
 <section class="hero" aria-labelledby="title">
  <div class="portraits" role="group" aria-label="Фотографии Марии" aria-roledescription="Галерея">
-  <img class="portrait speech current" src="meeting.webp?v=83904b54ff" alt="Мария Фёдорова на встрече Российского общества «Знание» на ВДНХ" fetchpriority="high">
-  <img class="portrait laureate" loading="lazy" fetchpriority="low" src="laureate.webp" alt="Мария с наградой на Российской креативной неделе. Топ-25 продюсеров 2025 года с проектом «МультиЗнания»" aria-hidden="true">
-  <img class="portrait studio" loading="lazy" fetchpriority="low" src="turquoise.webp" alt="Мария в полосатом костюме и розовых очках на бирюзовом фоне" aria-hidden="true">
-  <img class="portrait stage" loading="lazy" fetchpriority="low" src="stage.webp" alt="Выступление на марафоне «Знание.Книги»" aria-hidden="true">
+  <picture style="display:contents"><source media="(max-width:760px)" srcset="meeting-mobile.webp?v=ba0a0b28a8"><img class="portrait speech current" src="meeting.webp?v=f8eca572bb" alt="Мария Фёдорова на встрече Российского общества «Знание» на ВДНХ" fetchpriority="high"></picture>
+  <img class="portrait laureate" data-src="laureate.webp?v=1c8ff76f43" data-mobile="laureate-mobile.webp?v=7b58df5faa" alt="Мария с наградой на Российской креативной неделе. Топ-25 продюсеров 2025 года с проектом «МультиЗнания»" aria-hidden="true">
+  <img class="portrait studio" data-src="turquoise.webp?v=71da7c8a00" alt="Мария в полосатом костюме и розовых очках на бирюзовом фоне" aria-hidden="true">
+  <img class="portrait stage" data-src="stage.webp?v=341a6825ae" data-mobile="stage-mobile.webp?v=f889d5d6bd" alt="Выступление на марафоне «Знание.Книги»" aria-hidden="true">
  </div>
  <div class="wrap intro">
   <div class="intro-text">
@@ -554,7 +558,7 @@ dialog[open]{animation:enter .25s both}
    <p class="label"><svg aria-hidden="true" class="star"><use href="#star"/></svg> Предприниматель-инноватор</p>
    <h2 id="my-story">Я продюсер <br><i>по жизни</i></h2>
    <p class="hook">Как увлечь книгой того, кто не&nbsp;выпускает из&nbsp;рук телефон? Сначала мы сняли мультфильм. А&nbsp;потом я&nbsp;придумала, как в&nbsp;книгу сыграть.</p>
-   <figure class="about-art"><img src="togetherlive.webp" loading="lazy" alt="Мария и Владимир Фёдоровы на просветительском марафоне"><figcaption>Мария и Владимир Фёдоровы <span>«Знание.Книги»</span></figcaption></figure>
+   <figure class="about-art"><picture style="display:contents"><source media="(max-width:760px)" srcset="togetherlive-mobile.webp?v=74429183ed"><img src="togetherlive.webp?v=a2a9f74aca" loading="lazy" decoding="async" fetchpriority="low" alt="Мария и Владимир Фёдоровы на просветительском марафоне"></picture><figcaption>Мария и Владимир Фёдоровы <span>«Знание.Книги»</span></figcaption></figure>
   </div>
   <div class="bio">
    <article>
@@ -571,7 +575,7 @@ dialog[open]{animation:enter .25s both}
    </article>
    <article>
     <h3>100 NFT с подпиской на книги</h3>
-    <p>Мне важно, чтобы каждый мой проект приносил пользу. В&nbsp;2023 году я&nbsp;спродюсировала <a class="inline" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/work#rec625451578">NFT-коллекцию «Мультиратура»</a> вместе с&nbsp;ВКонтакте и&nbsp;книжным сервисом «Строки» от&nbsp;МТС. К&nbsp;каждому из&nbsp;100&nbsp;токенов прилагалась подписка на&nbsp;«Строки». Так зритель мог познакомиться с&nbsp;героем в&nbsp;мультфильме и&nbsp;сразу начать читать книгу о&nbsp;нём.</p>
+    <p>Мне важно, чтобы каждый мой проект приносил пользу. В&nbsp;2023 году я&nbsp;спродюсировала <a class="inline" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/work#rec625451578">NFT-коллекцию «Мультиратура»</a> вместе с&nbsp;ВКонтакте и&nbsp;книжным сервисом «Строки» от&nbsp;МТС. К&nbsp;каждому из&nbsp;100&nbsp;токенов прилагалась подписка на&nbsp;«Строки». Так зритель из&nbsp;мира NFT мог познакомиться с&nbsp;героем в&nbsp;мультфильме и&nbsp;сразу начать читать книгу о&nbsp;нём.</p>
    </article>
    <article>
     <h3>Семь книг. Семь мини-игр.</h3>
@@ -581,15 +585,17 @@ dialog[open]{animation:enter .25s both}
     <details><summary>Образование <svg aria-hidden="true" class="plus"><use href="#plus"/></svg></summary>
      <dl>
       <dt>2026 · Мастерская новых медиа</dt><dd>Выпускница программы «Стратегические коммуникации» (Стратком).</dd>
-      <dt>МГУ имени М. В. Ломоносова</dt><dd>Курс Николая Картозии «Креативный продюсер».</dd>
-      <dt>Cartier Women’s Initiative Academy</dt><dd>Участница программы 2023 года.</dd>
-      <dt>«Спичка»</dt><dd>Школа ораторского мастерства.</dd>
+      <dt><strong>МГУ имени М. В. Ломоносова</strong></dt>
+      <dd><em>Высшая школа (факультет) телевидения,</em><br>
+       <em>Специальность Креативный продюсер</em> (Курс Николая Картозии).</dd>
+      <dt><strong>Cartier Women’s Initiative Academy</strong></dt><dd>резидент программы 2023 года.</dd>
+      <dt class="short-course"><strong>«Спичка»</strong></dt> <dd>Школа ораторского мастерства. Курс самопрезентации и&nbsp;публичных выступлений.</dd>
       <dt>СГСЭУ</dt><dd>Высшее образование по специальности «Мировая экономика».</dd>
      </dl>
     </details>
     <details><summary>Опыт работы <svg aria-hidden="true" class="plus"><use href="#plus"/></svg></summary>
      <dl>
-      <dt>С 2020 · «Мультограм»</dt><dd>Сооснователь и генеральный директор. Продюсирую сериалы, музыкальные клипы и анимационные вставки. Среди работ студии — «МультУчёные», «Капибара Капи», клип для Бьянки, концертные заставки для группы PAIN, анимация для «МегаФона» и шоу «Однажды в России».</dd>
+      <dt><strong>С 2020 · «Мультограм»</strong></dt><dd>Сооснователь и генеральный директор. Продюсирую сериалы, музыкальные клипы и анимационные заставки. Среди работ студии — «МультУчёные», «Капибара Капи», клип для певицы Бьянки, концертные заставки для группы PAIN, анимация для «МегаФона», для шоу «Однажды в России» и многое другое.</dd>
       <dt>2015–2021 · PMPEOPLE</dt><dd>Основатель и руководитель музыкального продюсерского центра. Работала с 18 артистами, занималась продвижением, концертами и турами. Создала курс по продвижению с нуля.</dd>
       <dt>2016–2018 · НИЦ «МиТ»</dt><dd>Генеральный директор биотехнологического стартапа, резидента «Сколково».</dd>
       <dt>2014–2016 · ЗАО «СпецАвто»</dt><dd>Директор по маркетингу. Развивала сотрудничество с партнёрами в Южной Корее и Кремниевой долине.</dd>
@@ -644,35 +650,35 @@ dialog[open]{animation:enter .25s both}
  </div>
  <div class="project-grid">
  <div class="project-item project-heroic"><button class="project" aria-haspopup="dialog" aria-label="Подробнее о проекте «ИИстории о важном»">
-   <span class="cover"><img class="art-heroic" src="heroic.webp" loading="lazy" alt=""><span class="circle"><svg aria-hidden="true" class="plus"><use href="#plus"/></svg></span></span>
+   <span class="cover"><img class="art-heroic" src="heroic.webp?v=523b237228" loading="lazy" decoding="async" fetchpriority="low" alt=""><span class="circle"><svg aria-hidden="true" class="plus"><use href="#plus"/></svg></span></span>
    <span class="role">Руководитель проекта и продюсер</span><span class="name">ИИстории о важном</span><span class="description">Анимационный цикл о подвигах в мирное время и в годы войны. Истории рассказывают дети, которые сами совершили подвиг или стали его свидетелями.</span>
  </button>
  <template><div class="story"><span class="role">Руководитель проекта и продюсер</span><h2 id="project-name">ИИстории о важном</h2>
   <p>Каждый фильм основан на реальной истории и рассказан от лица ребёнка. Оборону Дома Павлова в Сталинграде мы видим глазами одиннадцатилетнего Толи. А тринадцатилетняя Валя рассказывает, почему решила остаться с защитниками Брестской крепости.</p><p>Первый фильм «Толя. История из Дома Павлова» победил в номинации «ИИ-проект» на фестивале «Ханжонков ДОК. Линия фронта». Второй фильм, «Валя из Бреста», выиграл питчинг на «Ленфильме».</p><a class="btn black" target="_blank" rel="noopener noreferrer" href="https://xn--80adnfaaa9aiecesmp.xn--p1ai/">Смотреть проект <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></div></template>
   <a class="under project-link" target="_blank" rel="noopener noreferrer" href="https://xn--80adnfaaa9aiecesmp.xn--p1ai/" aria-label="Сайт проекта — ИИстории о важном">Сайт проекта <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></div>
  <div class="project-item project-multi"><button class="project" aria-haspopup="dialog" aria-label="Подробнее о проекте «МультиЗнания»">
-   <span class="cover"><img class="art-multi" src="multi.webp?v=75d64c4c88" loading="lazy" alt=""><span class="circle"><svg aria-hidden="true" class="plus"><use href="#plus"/></svg></span></span>
+   <span class="cover"><picture style="display:contents"><source media="(max-width:760px)" srcset="multi-mobile.webp?v=b65dbe2794"><img class="art-multi" src="multi.webp?v=f1f3db3a8c" loading="lazy" decoding="async" fetchpriority="low" alt=""></picture><span class="circle"><svg aria-hidden="true" class="plus"><use href="#plus"/></svg></span></span>
    <span class="role">Руководитель проекта и продюсер</span><span class="name">МультиЗнания</span><span class="description">Сериалы о литературе, истории, космосе и географии. Около <span class="keep">100 млн</span> просмотров в онлайн-кинотеатрах и соцсетях за <span class="keep">2020–2026</span> годы.</span>
  </button>
  <template><div class="story"><span class="role">Руководитель проекта и продюсер</span><h2 id="project-name">МультиЗнания</h2>
   <p>Как за несколько минут увлечь подростка классикой? В «Мультиратуре» мы пересказываем книги с юмором, чтобы после серии захотелось открыть оригинал.</p><p>Вместе с «Мультиратурой» в проект входят «МультИстория», «МультиКосмос» и «МультиГеография». За <span class="keep">2020–2026</span> годы сериалы собрали около <span class="keep">100 млн</span> просмотров в онлайн-кинотеатрах и соцсетях.</p><a class="btn black" target="_blank" rel="noopener noreferrer" href="https://multiznanya.ru/">Смотреть сериалы <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></div></template>
   <a class="under project-link" target="_blank" rel="noopener noreferrer" href="https://multiznanya.ru/" aria-label="Сайт «МультиЗнаний» — МультиЗнания">Сайт «МультиЗнаний» <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></div>
  <div class="project-item project-invent"><button class="project" aria-haspopup="dialog" aria-label="Подробнее о проекте «Изобретариум»">
-   <span class="cover"><img class="art-invent" src="invent.webp" loading="lazy" alt=""><span class="circle"><svg aria-hidden="true" class="plus"><use href="#plus"/></svg></span></span>
+   <span class="cover"><img class="art-invent" src="invent.webp?v=727462b956" loading="lazy" decoding="async" fetchpriority="low" alt=""><span class="circle"><svg aria-hidden="true" class="plus"><use href="#plus"/></svg></span></span>
    <span class="role">Руководитель проекта и продюсер</span><span class="name">Изобретариум</span><span class="description">Пять историй о людях, чьи изобретения изменили мир. Сериал создан при поддержке программы «Гранты <span class="keep">VK Видео</span>».</span>
  </button>
  <template><div class="story"><span class="role">Руководитель проекта и продюсер</span><h2 id="project-name">Изобретариум</h2>
   <p>Как Попов научился передавать сигналы без проводов? Как луноходом управляли с Земли? От детского вопроса мы ведём зрителя прямо в мастерскую изобретателя.</p><p>В пяти десятиминутных сериях мы соединяем рисованную 2D-анимацию с инструментами искусственного интеллекта. Сериал создан при поддержке программы «Гранты <span class="keep">VK Видео</span>».</p><a class="btn black" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/ai">Смотреть на сайте студии <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></div></template>
   <a class="under project-link" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/ai" aria-label="Проект на сайте студии — Изобретариум">Проект на сайте студии <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></div>
  <div class="project-item project-serial"><button class="project" aria-haspopup="dialog" aria-label="Подробнее о проекте «Многое получается»">
-   <span class="cover"><img class="art-serial" src="serial.webp" loading="lazy" alt=""><span class="circle"><svg aria-hidden="true" class="plus"><use href="#plus"/></svg></span></span>
-   <span class="role">Продюсер анимационных вставок</span><span class="name">Многое получается</span><span class="description">В каждой серии этого молодёжного сериала есть рисованные эпизоды. Я продюсировала их создание в студии «Мультограм».</span>
+   <span class="cover"><img class="art-serial" src="serial.webp?v=c58d4051a5" loading="lazy" decoding="async" fetchpriority="low" alt=""><span class="circle"><svg aria-hidden="true" class="plus"><use href="#plus"/></svg></span></span>
+   <span class="role">Продюсер анимационных вставок</span><span class="name">Многое получается</span><span class="description">В каждой серии этого молодёжного сериала есть рисованные эпизоды. Я продюсировала их создание.</span>
  </button>
  <template><div class="story"><span class="role">Продюсер анимационных вставок</span><h2 id="project-name">Многое получается</h2>
   <p>Для сериала «Многое получается» я продюсировала анимационные вставки. Мы сделали их для каждой серии. Сериал вышел на CHILL и Wink.</p><p>В одной из вставок герои попадают в мир компьютерной игры, в другой за руль садится рассерженный заяц. В подборке студии можно увидеть эти и другие кадры.</p><a class="btn black" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/tpost/3y1yyp6xe1-vishel-serial-mnogoe-poluchaetsya-gde-mi">Посмотреть кадры <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></div></template>
   <a class="under project-link" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/tpost/3y1yyp6xe1-vishel-serial-mnogoe-poluchaetsya-gde-mi" aria-label="Посмотреть кадры — Многое получается">Посмотреть кадры <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></div>
  <div class="project-item project-game"><button class="project" aria-haspopup="dialog" aria-label="Подробнее о проекте «Мультиратура»">
-   <span class="cover"><img class="art-game" src="game.webp" loading="lazy" alt=""><span class="circle"><svg aria-hidden="true" class="plus"><use href="#plus"/></svg></span></span>
+   <span class="cover"><img class="art-game" src="game.webp?v=197152edc4" loading="lazy" decoding="async" fetchpriority="low" alt=""><span class="circle"><svg aria-hidden="true" class="plus"><use href="#plus"/></svg></span></span>
    <span class="role">Автор и геймдизайнер</span><span class="name">Мультиратура</span><span class="description">Семь мини-игр по книгам школьной программы в одном приложении VK Mini Apps. У каждой книги свои правила и три уровня сложности.</span>
  </button>
  <template><div class="story"><span class="role">Автор и геймдизайнер</span><h2 id="project-name">Мультиратура</h2>
@@ -693,7 +699,7 @@ dialog[open]{animation:enter .25s both}
   <a class="btn black" href="mailto:multogram@mail.ru?subject=Приглашение%20на%20выступление">Пригласить на выступление <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a>
  </div>
  <figure class="lecture">
-  <a target="_blank" rel="noopener noreferrer" href="https://multogram.ru/tpost/9xrtn2ndv1-prodyuser-studii-vipusknik-stratkom-mnm"><img src="stratcom.webp" alt="Мария Фёдорова на вручении дипломов Мастерской новых медиа" loading="lazy"></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://multogram.ru/tpost/9xrtn2ndv1-prodyuser-studii-vipusknik-stratkom-mnm"><img src="stratcom.webp?v=d1da706718" alt="Мария Фёдорова на вручении дипломов Мастерской новых медиа" loading="lazy" decoding="async" fetchpriority="low"></a>
   <figcaption><a target="_blank" rel="noopener noreferrer" href="https://multogram.ru/tpost/9xrtn2ndv1-prodyuser-studii-vipusknik-stratkom-mnm">Выпуск «Страткома» · Мастерская новых медиа, 2026 <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></figcaption>
  </figure>
 </section>
@@ -703,9 +709,9 @@ dialog[open]{animation:enter .25s both}
    <p class="label"><svg aria-hidden="true" class="star"><use href="#star"/></svg> Моё хобби</p>
    <h2 id="my-books">Пишу книги<br><i>о дочке</i></h2>
    <p>Обычно я&nbsp;ищу героев для мультфильмов в&nbsp;книгах. А&nbsp;главная героиня моих собственных книг живёт со&nbsp;мной.</p>
-   <p>В&nbsp;2026 году я&nbsp;выпустила три книги о&nbsp;дочке. Одна из&nbsp;них&nbsp;— «Иванка и&nbsp;волшебное „Пора домой“».</p>
+   <p>В&nbsp;2026 году я&nbsp;выпустила три книги о&nbsp;дочке Иванне. Это самая любимая работа на&nbsp;свете!</p>
   </div>
-  <img class="jacket" src="ivanka.webp" loading="lazy" alt="Обложка книги «Иванка и волшебное „Пора домой“». Девочка в ночном колпаке заглядывает в лес.">
+  <img class="jacket" src="ivanka.webp?v=5241d1a352" loading="lazy" decoding="async" fetchpriority="low" alt="Обложка книги «Иванка и волшебное „Пора домой“». Девочка в ночном колпаке заглядывает в лес.">
  </div>
 </section>
 <section id="awards" class="dark">
@@ -804,35 +810,35 @@ dialog[open]{animation:enter .25s both}
  <div class="heading"><h2>Интервью <i>и выступления</i></h2><a class="under" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/smi">СМИ о студии <svg aria-hidden="true" class="diag"><use href="#diag"/></svg></a></div>
  <div id="publications">
    <a class="press" target="_blank" rel="noopener noreferrer" href="https://interviewrussia.ru/moda/kak-vernut-modu-na-chtenie/" >
-    <img alt="" src="interview.webp" loading="lazy">
+    <img alt="" src="interview.webp?v=3c22b63680" loading="lazy" decoding="async" fetchpriority="low">
     <span class="source">Interview Russia<small>Интервью</small></span><strong>Как вернуть моду на чтение?</strong><span class="circle"><svg aria-hidden="true" class="diag"><use href="#diag"/></svg></span>
    </a>
    <a class="press" target="_blank" rel="noopener noreferrer" href="https://znanierussia.ru/library/video/ot-pisatelya-do-personazha-multiplikacionnye-istorii-3189" >
-    <img alt="" src="marathon.webp" loading="lazy">
+    <img alt="" src="marathon.webp?v=f5899a4b1f" loading="lazy" decoding="async" fetchpriority="low">
     <span class="source">Знание.Книги<small>Лекция</small></span><strong>От писателя до персонажа: мультипликационные истории</strong><span class="circle"><svg aria-hidden="true" class="diag"><use href="#diag"/></svg></span>
    </a>
    <a class="press" target="_blank" rel="noopener noreferrer" href="https://culturaonline.ru/projects-c/multiznaniya/" >
-    <img alt="" src="culturepic.webp" loading="lazy">
+    <img alt="" src="culturepic.webp?v=e808a6dc13" loading="lazy" decoding="async" fetchpriority="low">
     <span class="source">Культура онлайн<small>Интервью</small></span><strong>Как команда «МультиЗнаний» придумывает сценарии для мультфильмов</strong><span class="circle"><svg aria-hidden="true" class="diag"><use href="#diag"/></svg></span>
    </a>
    <a class="press" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/tpost/3u99ft1mi1-multigeografiya-na-rossiiskom-forume-po" >
-    <img alt="" src="forum.webp" loading="lazy">
+    <img alt="" src="forum.webp?v=db32ac01ff" loading="lazy" decoding="async" fetchpriority="low">
     <span class="source">Форум по туризму<small>Выступление</small></span><strong>«МультиГеография» на Российском форуме по развитию туризма</strong><span class="circle"><svg aria-hidden="true" class="diag"><use href="#diag"/></svg></span>
    </a>
    <a class="press" target="_blank" rel="noopener noreferrer" href="https://vk.com/clip-139800725_456239674" hidden>
-    <img alt="" src="meeting.webp?v=83904b54ff" loading="lazy">
+    <picture style="display:contents"><source media="(max-width:760px)" srcset="meeting-mobile.webp?v=ba0a0b28a8"><img alt="" src="meeting.webp?v=f8eca572bb" loading="lazy" decoding="async" fetchpriority="low"></picture>
     <span class="source">Общество «Знание»<small>Фрагмент эфира</small></span><strong>От великих открытий до классики литературы: мир глазами мультипликации</strong><span class="circle"><svg aria-hidden="true" class="diag"><use href="#diag"/></svg></span>
    </a>
    <a class="press" target="_blank" rel="noopener noreferrer" href="https://ru.beincrypto.com/multogram-mariya-fedorova/" hidden>
-    <img alt="" src="crypto.webp" loading="lazy">
+    <img alt="" src="crypto.webp?v=32bfd2e6ef" loading="lazy" decoding="async" fetchpriority="low">
     <span class="source">BeInCrypto Russia<small>Интервью</small></span><strong>«Мы популяризуем русскую литературу через NFT»</strong><span class="circle"><svg aria-hidden="true" class="diag"><use href="#diag"/></svg></span>
    </a>
    <a class="press" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/tpost/70zfmjs4x1-issledovanie-sotsialnii-effekt-multiznan" hidden>
-    <img alt="" src="study.webp" loading="lazy">
+    <img alt="" src="study.webp?v=65bab6fc68" loading="lazy" decoding="async" fetchpriority="low">
     <span class="source">Блог «Мультограм»<small>Исследование</small></span><strong>Как «МультиЗнания» влияют на интерес молодёжи к чтению</strong><span class="circle"><svg aria-hidden="true" class="diag"><use href="#diag"/></svg></span>
    </a>
    <a class="press" target="_blank" rel="noopener noreferrer" href="https://mytyshi.ru/article/regionalnyj-etap-konkursa-moj-dobryj-biznes-zavershilsya-v-podmoskove-503552" hidden>
-    <img alt="" src="business.webp" loading="lazy">
+    <img alt="" src="business.webp?v=fa7e79eb0b" loading="lazy" decoding="async" fetchpriority="low">
     <span class="source">Мой добрый бизнес<small>Награждение</small></span><strong>«МультиЗнания» — лучший культурно-просветительский проект Московской области</strong><span class="circle"><svg aria-hidden="true" class="diag"><use href="#diag"/></svg></span>
    </a></div>
  <div class="all"><button class="btn outline" id="more" aria-expanded="false" aria-controls="publications"><span>Ещё 4 материала</span> <svg aria-hidden="true" class="plus"><use href="#plus"/></svg></button></div>
@@ -906,9 +912,27 @@ dialog[open]{animation:enter .25s both}
   const photos=all('.portrait');
   find('.photo-total').textContent=two(photos.length);
   find('.track').style.setProperty('--photos',photos.length);
-  let slide=0;
-  function move(delta){
-    slide=wrap(slide+delta,photos.length);
+  let slide=0, request=0;
+  async function move(delta){
+    const turn=++request;
+    const next=slide=wrap(slide+delta,photos.length);
+    const photo=photos[next];
+    if(!photo.hasAttribute('src')){
+      photo.src=photo.dataset.mobile && matchMedia('(max-width:760px)').matches
+        ? photo.dataset.mobile : photo.dataset.src;
+    }
+    if(!photo.complete || !photo.naturalWidth){
+      try{ await photo.decode() }
+      catch{
+        if(turn!==request)return;
+        if(!photo.naturalWidth){
+          if(photo.dataset.src)photo.removeAttribute('src');
+          slide=photos.findIndex(img=>img.classList.contains('current'));
+          return;
+        }
+      }
+    }
+    if(turn!==request)return;
     photos.forEach((img,i)=>{
       img.classList.toggle('current',i===slide);
       img.setAttribute('aria-hidden',String(i!==slide));
@@ -949,7 +973,9 @@ dialog[open]{animation:enter .25s both}
 
   const info=find('#project-info'), project=find('#project-dialog');
   all('.project').forEach(b=>b.onclick=()=>{
-    const img=find('img',b).cloneNode();
+    const original=find('img',b);
+    const img=original.cloneNode();
+    img.src=original.currentSrc||original.src;
     img.loading='eager';
     const still=document.createElement('div');
     still.className='still';
