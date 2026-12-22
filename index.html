@@ -404,9 +404,6 @@ dialog[open]{animation:enter .25s both}
 .bio dd:has(+.short-course){margin-bottom:16px}
 .bio .inline{color:#153f43;text-decoration-color:#246a7085}
 .bio .details{margin-top:30px}
-.recognition{color:#dddfdf;margin-top:23px;max-width:50ch;font-size:clamp(16px,1.25vw,23px);letter-spacing:-.012em;text-wrap:pretty}
-.recognition .inline{text-decoration-color:var(--accent)}
-.recognition .inline:hover{color:var(--accent)}
 /* Моя сила */
 .skill-game{display:grid;grid-template-columns:.98fr 1.02fr;column-gap:clamp(48px,7vw,142px);padding-block:clamp(78px,7.1vw,135px);align-items:center}
 .skills-title{align-self:end}
@@ -500,10 +497,9 @@ dialog[open]{animation:enter .25s both}
  .book-words p:not(.label){margin-top:13px}
  .jacket{max-width:380px;align-self:center}
  .bookshelf{padding-bottom:68px}
- .recognition{margin-top:18px;font-size:15px}
  .dark .heading{align-items:flex-start}
 }
-@media(max-width:480px){.recognition{padding-right:0}.dark .heading h2{max-width:7em}.origin .label{gap:6px}}
+@media(max-width:480px){.dark .heading h2{max-width:7em}.origin .label{gap:6px}}
 
 .skills-copy .inline{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}.skills-copy .inline:hover{color:white}
 </style>
@@ -718,7 +714,7 @@ dialog[open]{animation:enter .25s both}
  <div class="wrap space">
   <p class="label"><svg aria-hidden="true" class="star"><use href="#star"/></svg> Личные достижения и успехи команды</p>
   <div class="heading">
-   <div><h2>Награды <i>и благодарности</i></h2><p class="recognition">В&nbsp;2025 году с&nbsp;«МультиЗнаниями» я&nbsp;вошла в&nbsp;<a class="inline" target="_blank" rel="noopener noreferrer" href="https://multogram.ru/tpost/2ff8bk46c1-prodyuser-multiznaniya-voshel-v-top-25-p">топ-25 креативных продюсеров России</a>.</p></div>
+   <div><h2>Награды <i>и благодарности</i></h2></div>
    <div class="award-nav"><button class="circle" id="back" aria-label="Предыдущие награды"><svg aria-hidden="true" class="left"><use href="#right"/></svg></button><button class="circle" id="forward" aria-label="Следующие награды"><svg aria-hidden="true" class="right"><use href="#right"/></svg></button></div>
   </div>
   <div class="shelf" id="shelf">
